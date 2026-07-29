@@ -106,6 +106,10 @@
       --line: #e5e7eb;
     }
     * { box-sizing: border-box; }
+    /* hidden属性を確実に効かせる。
+       .debug-badge のように display を指定したクラスがあると、
+       UAスタイルの [hidden]{display:none} が上書きされて表示されてしまう */
+    [hidden] { display: none !important; }
     body {
       margin: 0;
       font-family: -apple-system, "Hiragino Kaku Gothic ProN", sans-serif;
